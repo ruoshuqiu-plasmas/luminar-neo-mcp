@@ -1,0 +1,7 @@
+{
+  "steps": [
+    {"tool": "develop", "section": "Color", "values": {"exposure": 0.68, "contrast": 11, "highlights": -12, "shadows": 23, "temperature": 12, "tint": -22, "vibrance": 9}},
+    {"tool": "enhance", "values": {"accent": 23}},
+    {"tool": "structure", "values": {"amount": 13, "boost": 5}}
+  ]
+}

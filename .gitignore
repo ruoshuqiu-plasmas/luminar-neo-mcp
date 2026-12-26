@@ -1,0 +1,45 @@
+# Build output and editor state
+/build/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.dSYM/
+.DS_Store
+__pycache__/
+*.py[cod]
+/luminar-neo-mcp
+
+# Machine-local settings, logs and private test results
+.env
+.env.*
+.codex/
+*.log
+*.local.*
+/验证记录.json
+/使用说明.md
+/work/
+/outputs/
+/Inputs/
+/Exports/
+/previews/
+*.luminarneo
+*.xmp
+
+# Keep original photos, exported images and comparison pages out of Git.
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[aA][rR][wW]
+*.[nN][eE][fF]
+*.[cC][rR][23]
+*.[rR][aA][fF]
+*.[dD][nN][gG]
+*.[oO][rR][fF]
+*.[rR][wW]2
+*.html

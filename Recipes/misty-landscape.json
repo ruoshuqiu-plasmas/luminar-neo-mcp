@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {"tool": "develop", "section": "Color", "values": {"exposure": 0.34, "contrast": 12, "highlights": -33, "shadows": 37, "temperature": -3, "tint": -4, "vibrance": 12, "saturation": -6}},
+    {"tool": "enhance", "values": {"accent": 24, "sky": 8}},
+    {"tool": "landscape", "values": {"dehaze": 15, "golden_hour": 7}},
+    {"tool": "structure", "values": {"amount": 10, "boost": 5}}
+  ]
+}
